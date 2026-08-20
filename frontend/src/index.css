@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-dark-navy: #0B192C;
+  --accent-gold: #FFD700;
+  --bg-light: #F5F7FA;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-light);
+}
+
+.bg-recope-navy {
+  background-color: #0B192C;
+}
+
+.text-recope-gold {
+  color: #FFD700;
+}
+
+.bg-recope-gold {
+  background-color: #FFD700;
+}
+
+.border-recope-gold {
+  border-color: #FFD700;
+}
